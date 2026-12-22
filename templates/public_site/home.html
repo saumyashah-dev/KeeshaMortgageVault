@@ -1,0 +1,415 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Explore mortgage options, calculate affordability and connect with mortgage advisors at Keesha Mortgage Vault.">
+
+    <title>Keesha Mortgage Vault | Your Home Financing Partner</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+<!-- Navigation -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top kmv-navbar">
+    <div class="container">
+
+        <a class="navbar-brand" href="/">
+            <span class="brand-icon">K</span>
+            <span>KEESHA<span class="brand-highlight">.</span></span>
+        </a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mainNavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNavbar">
+
+            <ul class="navbar-nav mx-auto">
+                <li class="nav-item">
+                    <a class="nav-link active" href="#home">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#solutions">Mortgage Solutions</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#calculator">Calculator</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+            </ul>
+
+            <a href="#contact" class="btn btn-primary-custom">
+                Get Started <span>↗</span>
+            </a>
+
+        </div>
+    </div>
+</nav>
+
+
+<!-- Hero Section -->
+<section class="hero-section" id="home">
+
+    <div class="hero-glow"></div>
+
+    <div class="container position-relative">
+
+        <div class="row align-items-center min-vh-100">
+
+            <div class="col-lg-7">
+
+                <div class="hero-badge">
+                    <span class="status-dot"></span>
+                    SMARTER MORTGAGE MANAGEMENT
+                </div>
+
+                <h1 class="hero-title">
+                    Your Dream Home.
+                    <span>Our Guidance.</span>
+                    Your Future.
+                </h1>
+
+                <p class="hero-description">
+                    Discover mortgage solutions designed around your
+                    financial goals. Explore your options, calculate
+                    affordability and take the next step towards
+                    your dream home.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#solutions" class="btn btn-primary-custom btn-lg">
+                        Explore Solutions ↗
+                    </a>
+
+                    <a href="#calculator" class="btn btn-outline-custom btn-lg">
+                        Calculate Affordability
+                    </a>
+                </div>
+
+                <div class="hero-trust">
+                    <span>✦</span>
+                    A clearer path to smarter home financing.
+                </div>
+
+            </div>
+
+            <div class="col-lg-5">
+
+                <div class="hero-visual">
+
+                    <div class="floating-label">
+                        <span class="status-dot"></span>
+                        Your home journey starts here
+                    </div>
+
+                    <div class="home-card">
+
+                        <div class="home-card-top">
+                            <span>YOUR NEXT CHAPTER</span>
+                            <span class="home-card-icon">⌂</span>
+                        </div>
+
+                        <div class="home-illustration">
+                            <div class="sun"></div>
+                            <div class="house">
+                                <div class="roof"></div>
+                                <div class="house-body">
+                                    <div class="window"></div>
+                                    <div class="door"></div>
+                                    <div class="window window-two"></div>
+                                </div>
+                            </div>
+                            <div class="ground"></div>
+                        </div>
+
+                        <div class="home-card-bottom">
+                            <div>
+                                <small>YOUR DREAM HOME</small>
+                                <h3>Starts With A Plan.</h3>
+                            </div>
+                            <span class="arrow-circle">↗</span>
+                        </div>
+
+                    </div>
+
+                    <div class="floating-card">
+                        <span class="floating-icon">✓</span>
+                        <div>
+                            <strong>Plan with confidence</strong>
+                            <small>Explore your mortgage options</small>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- Features -->
+<section class="features-section" id="about">
+
+    <div class="container">
+
+        <div class="section-heading text-center">
+            <span class="section-label">WHY KEESHA MORTGAGE VAULT</span>
+
+            <h2>
+                Mortgage Planning,
+                <span>Simplified.</span>
+            </h2>
+
+            <p>
+                Everything you need to make informed mortgage decisions,
+                organized in one convenient platform.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-4">
+                <div class="feature-card">
+                    <div class="feature-icon">⌂</div>
+                    <h4>Mortgage Options</h4>
+                    <p>
+                        Explore available mortgage options and
+                        understand different financing possibilities.
+                    </p>
+                    <a href="#solutions">Explore options ↗</a>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="feature-card">
+                    <div class="feature-icon">▤</div>
+                    <h4>Affordability Calculator</h4>
+                    <p>
+                        Estimate your mortgage affordability using
+                        your income and financial information.
+                    </p>
+                    <a href="#calculator">Calculate now ↗</a>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="feature-card">
+                    <div class="feature-icon">◷</div>
+                    <h4>Expert Consultations</h4>
+                    <p>
+                        Connect with mortgage advisors and schedule
+                        a consultation for personalized guidance.
+                    </p>
+                    <a href="#contact">Book consultation ↗</a>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- Solutions -->
+<section class="solutions-section" id="solutions">
+
+    <div class="container">
+
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-6">
+
+                <span class="section-label">YOUR FINANCIAL JOURNEY</span>
+
+                <h2 class="section-title">
+                    Make Your Next
+                    <span>Move With Confidence.</span>
+                </h2>
+
+                <p class="section-description">
+                    Mortgage planning should feel organized, transparent
+                    and straightforward. KMV brings essential tools
+                    and advisory services together.
+                </p>
+
+                <div class="solution-list">
+                    <div>✓ Explore mortgage possibilities</div>
+                    <div>✓ Understand estimated affordability</div>
+                    <div>✓ Organize important financial documents</div>
+                    <div>✓ Connect with mortgage advisors</div>
+                </div>
+
+                <a href="#contact" class="btn btn-primary-custom mt-4">
+                    Start Your Journey ↗
+                </a>
+
+            </div>
+
+            <div class="col-lg-6">
+
+                <div class="solution-panel">
+
+                    <div class="panel-top">
+                        <span>YOUR MORTGAGE JOURNEY</span>
+                        <span class="panel-indicator">●</span>
+                    </div>
+
+                    <div class="journey-step">
+                        <div class="step-number">01</div>
+                        <div>
+                            <h5>Explore</h5>
+                            <p>Discover mortgage possibilities.</p>
+                        </div>
+                    </div>
+
+                    <div class="journey-step">
+                        <div class="step-number">02</div>
+                        <div>
+                            <h5>Calculate</h5>
+                            <p>Estimate your financial affordability.</p>
+                        </div>
+                    </div>
+
+                    <div class="journey-step">
+                        <div class="step-number">03</div>
+                        <div>
+                            <h5>Consult</h5>
+                            <p>Connect with a mortgage advisor.</p>
+                        </div>
+                    </div>
+
+                    <div class="journey-step">
+                        <div class="step-number">04</div>
+                        <div>
+                            <h5>Organize</h5>
+                            <p>Manage your mortgage documents.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- Calculator CTA -->
+<section class="calculator-section" id="calculator">
+
+    <div class="container">
+
+        <div class="calculator-banner">
+
+            <div>
+                <span class="section-label">PLAN BEFORE YOU PROCEED</span>
+
+                <h2>
+                    Know What You Can Afford.
+                    <span>Plan What Comes Next.</span>
+                </h2>
+
+                <p>
+                    Take the first step towards understanding your
+                    home financing possibilities.
+                </p>
+            </div>
+
+            <a href="#contact" class="btn btn-primary-custom btn-lg">
+                Get Started ↗
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- Contact -->
+<section class="contact-section" id="contact">
+
+    <div class="container text-center">
+
+        <span class="section-label">LET'S CONNECT</span>
+
+        <h2>
+            Your Home Journey
+            <span>Starts Here.</span>
+        </h2>
+
+        <p>
+            Have questions about mortgage planning?
+            Connect with our team to discuss your requirements.
+        </p>
+
+        <a href="mailto:info@example.com"
+           class="btn btn-primary-custom btn-lg">
+            Contact Our Team ↗
+        </a>
+
+        <small class="d-block mt-3 text-secondary">
+            Contact email is a temporary placeholder.
+        </small>
+
+    </div>
+</section>
+
+
+<!-- Footer -->
+<footer class="kmv-footer">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-md-6">
+                <a class="navbar-brand" href="/">
+                    <span class="brand-icon">K</span>
+                    KEESHA<span class="brand-highlight">.</span>
+                </a>
+
+                <p class="footer-description">
+                    Making mortgage planning more organized
+                    and accessible.
+                </p>
+            </div>
+
+            <div class="col-md-6 text-md-end">
+                <p class="mb-0">
+                    © 2026 Keesha Mortgage Vault.
+                    All rights reserved.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
